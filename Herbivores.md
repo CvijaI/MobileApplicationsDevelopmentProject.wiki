@@ -1,4 +1,4 @@
-### Herbivores page has definition of herbivores, a list of types of herbivores(names and examples for each) and 3 buttons(Herbivores, Omnivores, Home).
+### Herbivores page has definition of herbivores, a list of types of herbivores(names and examples for each) and 3 buttons(Carnivores, Omnivores, Home).
 ### Clicking on the button takes you to their corresponding page.
 ###  Carnivores button takes you to the Carnivores page.
 ###  Omnivores button takes you to the Omnivores page.

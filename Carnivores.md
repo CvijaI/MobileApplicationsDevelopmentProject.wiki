@@ -1,1 +1,5 @@
-![image](https://github.com/CvijaI/MobileApplicationsDevelopmentProject/assets/123738999/5b33a693-9cc2-4758-abf1-b4435d583cdd)
+### Carnivore page has definition of carnivores, a list of 5 largest animals(names and pictures) and 3 buttons(Herbivores, Omnivores, Home).
+###  Herbivores button takes you to the Herbivore page.
+###  Omnivores button takes you to the Omnivores page.
+###  Home button takes you to the Home page.
+![image](https://github.com/CvijaI/MobileApplicationsDevelopmentProject/assets/123738999/30987d56-6f57-40a7-b14b-1cb8429fe105)

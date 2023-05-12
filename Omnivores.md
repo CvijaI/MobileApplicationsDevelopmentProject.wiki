@@ -4,5 +4,4 @@
 ###  Herbivores button takes you to the Herbivores page.
 ###  Home button takes you to the Home page.
 
-![image](https://github.com/CvijaI/MobileApplicationsDevelopmentProject/assets/123738999/243d6bd8-7dea-4d89-b355-889551784f8f)
-![image](https://github.com/CvijaI/MobileApplicationsDevelopmentProject/assets/123738999/7f39bde5-eaf4-487b-8924-1741000d186c)
+![image](https://github.com/CvijaI/MobileApplicationsDevelopmentProject/assets/123738999/243d6bd8-7dea-4d89-b355-889551784f8f)![image](https://github.com/CvijaI/MobileApplicationsDevelopmentProject/assets/123738999/c7ddb97d-bbc4-4b7f-bf5b-24d389ff6c8a)
